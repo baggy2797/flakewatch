@@ -1,5 +1,5 @@
 [build-system]
-requires = ["hatchling>=1.25"]
+requires = ["hatchling>=1.33.0"]
 build-backend = "hatchling.build"
 
 [project]
@@ -25,17 +25,17 @@ classifiers = [
   "Typing :: Typed",
 ]
 dependencies = [
-  "typer>=0.12",
-  "pydantic>=2.6,<3",
+  "typer>=0.29.1",
+  "pydantic>=2.14.4,<3",
   "defusedxml>=0.7.1",
 ]
 
 [project.optional-dependencies]
 dev = [
-  "pytest>=8",
-  "pytest-cov>=5",
-  "ruff>=0.6",
-  "mypy>=1.10",
+  "pytest>=9.2.0",
+  "pytest-cov>=7.1.0",
+  "ruff>=0.17.6",
+  "mypy>=2.4.1",
   "types-defusedxml",
   "build",
 ]
